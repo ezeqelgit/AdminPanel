@@ -77,8 +77,6 @@ npm run dev
 
 ## Скриншоты
 
-Добавь сюда 2–3 кадра UI (логин, лента постов, members/tags) — для портфолио это сильно помогает.
-
 ```md
 ![Posts](docs/screenshots/posts.png)
 ![Members](docs/screenshots/members.png)
