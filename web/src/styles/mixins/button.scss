@@ -1,0 +1,14 @@
+@mixin button-primary {
+  background: rgba(190, 163, 112, 1);
+  transition: background 0.3s ease;
+  color: rgba(39, 39, 39, 1);
+
+  &:hover {
+    background: rgba(255, 228, 179, 0.8);
+  }
+
+  &:active {
+    transition: none;
+    background: rgba(190, 163, 112, 1);
+  }
+}

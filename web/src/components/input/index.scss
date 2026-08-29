@@ -1,0 +1,21 @@
+.input-container {
+  @include flex-column;
+  gap: rem(15px);
+
+  > p {
+    color: rgba(255, 255, 255, 1);
+    font-size: rem(14px);
+  }
+
+  .input {
+    padding: rem(18px) rem(15px);
+    box-sizing: border-box;
+    border: rem(1px) solid rgba(190, 163, 112, 1);
+    border-radius: rem(10px);
+    color: rgba(255, 255, 255, 1);
+  
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.3);
+    }
+  }
+}

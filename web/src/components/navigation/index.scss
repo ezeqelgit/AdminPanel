@@ -1,0 +1,32 @@
+.navigation {
+  width: 100%;
+  @include flex-space-between;
+  height: rem(45px);
+  
+  &-menu {
+    @include flex-center;
+    gap: rem(15px);
+
+    &-item {
+      @include flex-center;
+      padding: 0 rem(47px);
+      height: 100%;
+      box-sizing: border-box;
+      border-radius: rem(5px);
+      background: rgba(190, 163, 112, 1);
+      @include button-primary;
+      cursor: pointer;
+      text-decoration: none;
+    }
+  }
+
+  &-exit {
+    @include flex-center;
+    gap: rem(7px);
+    cursor: pointer;
+    @include button-primary;
+    height: 100%;
+    padding: 0 rem(25px);
+    border-radius: rem(5px);
+  }
+}

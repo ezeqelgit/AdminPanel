@@ -1,0 +1,72 @@
+.notifications {
+  width: 100%;
+  @include flex-justify-content;
+  padding: rem(50px);
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  &-item {
+    @include flex-column;
+    width: 100%;
+    max-width: rem(300px);
+    gap: rem(10px);
+    padding: rem(17px);
+    box-sizing: border-box;
+    background: rgba(16, 16, 16, 1);
+    border-radius: rem(10px);
+    border: rem(1px) solid;
+    transform: translateY(-120%);
+    opacity: 0;
+    transition:
+      transform 0.35s ease,
+      opacity 0.35s ease;
+
+    &--shown {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    &--ERROR {
+      border-color: rgba(190, 112, 112, 1);
+
+      .notifications-item-title > p {
+        color: rgba(190, 112, 112, 1);
+      }
+    }
+
+    &--SUCCESS {
+      border-color: rgba(112, 190, 138, 1);
+
+      .notifications-item-title > p {
+        color: rgba(112, 190, 138, 1);
+      }
+    }
+
+    &-title {
+      @include flex-align-center;
+      gap: rem(6px);
+
+      > svg {
+        width: rem(16px);
+        height: rem(16px);
+        flex-shrink: 0;
+      }
+
+      > p {
+        font-size: rem(14px);
+      }
+    }
+
+    > p {
+      font-size: rem(14px);
+      color: rgba(255, 255, 255, 1);
+      line-height: rem(20px);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  }
+}

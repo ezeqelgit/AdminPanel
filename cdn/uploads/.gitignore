@@ -1,0 +1,5 @@
+# Keep the folder in git, ignore uploaded files
+*
+!.gitkeep
+!**/
+!.gitignore

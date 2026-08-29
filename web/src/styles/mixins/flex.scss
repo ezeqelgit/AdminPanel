@@ -1,0 +1,39 @@
+@mixin flex($align: null, $justify: null, $direction: null) {
+  display: flex;
+
+  @if $align {
+    align-items: $align;
+  }
+
+  @if $justify {
+    justify-content: $justify;
+  }
+
+  @if $direction {
+    flex-direction: $direction;
+  }
+}
+
+@mixin flex-center {
+  @include flex(center, center);
+}
+
+@mixin flex-column {
+  @include flex($direction: column);
+}
+
+@mixin flex-center-column {
+  @include flex(center, center, column);
+}
+
+@mixin flex-align-center {
+  @include flex(center, null, null);
+}
+
+@mixin flex-justify-content {
+  @include flex(null, center, null);
+}
+
+@mixin flex-space-between {
+  @include flex(null, space-between, null);
+}

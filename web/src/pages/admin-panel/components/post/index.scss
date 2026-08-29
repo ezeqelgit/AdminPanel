@@ -1,0 +1,94 @@
+.post {
+  @include flex-column;
+  gap: rem(20px);
+
+  &-header {
+    @include flex-space-between;
+
+    &-author {
+      @include flex-center;
+      gap: rem(10px);
+
+      &-icon {
+        width: rem(53px);
+        height: rem(53px);
+        border-radius: 50%;
+        background: rgba(190, 163, 112, 1);
+        @include flex-center;
+      }
+
+      &-name {
+        @include flex-column;
+        gap: rem(10px);
+
+        .name {
+          font-size: rem(16px);
+          color: rgba(255, 255, 255, 1);
+        }
+
+        .tags {
+          font-size: rem(14px);
+          color: rgba(190, 163, 112, 1);
+        }
+      }
+    }
+
+    &-functions {
+      @include flex-center;
+      gap: rem(10px);
+
+      .button {
+        width: rem(40px);
+        height: rem(40px);
+        padding: 0;
+
+        > svg {
+          width: rem(20px);
+          height: rem(20px);
+        }
+
+        &.delete {
+          background: rgba(190, 112, 112, 1);
+
+          &:hover {
+            background: rgb(255, 145, 145);
+          }
+
+          &:active {
+            transition: none;
+            background: rgb(190, 112, 112, 1);
+          }
+        }
+      }
+    }
+  }
+
+  &-content {
+    @include flex-column;
+    gap: rem(15px);
+
+    &-images {
+      @include flex-align-center;
+      gap: rem(10px);
+
+      > img {
+        width: rem(245px);
+        height: rem(134px);
+        object-fit: cover;
+        border-radius: rem(5px);
+      }
+    }
+    
+    > p {
+      color: rgba(255, 255, 255, 1);
+      font-size: rem(16px);
+      line-height: rem(20px);
+
+      &.date {
+        color: rgba(190, 163, 112, 1);
+        font-size: rem(14px);
+        line-height: rem(18px);
+      }
+    }
+  }
+}

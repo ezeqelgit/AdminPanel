@@ -1,0 +1,14 @@
+.content {
+  @include flex-column;
+  gap: rem(20px);
+
+  &-input {
+    @include flex-column;
+    gap: rem(15px);
+
+    > p {
+      color: rgba(255, 255, 255, 1);
+      font-size: rem(14px);
+    }
+  }
+}

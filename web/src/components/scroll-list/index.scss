@@ -1,0 +1,39 @@
+.scroll-list {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  @include flex-column;
+
+  &-scroller {
+    flex: 1;
+    min-height: 0;
+    width: calc(100% + #{rem(10px)});
+    overflow-y: auto;
+
+    &::-webkit-scrollbar {
+      width: rem(2px);
+    }
+
+    &::-webkit-scrollbar-track {
+      background: rgba(190, 163, 112, 0.274);
+      margin-bottom: rem(50px);
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: rgba(190, 163, 112, 1);
+      border-radius: rem(8px);
+    }
+  }
+
+  &-content {
+    @include flex-column;
+    gap: rem(30px);
+    width: calc(100% - #{rem(10px)});
+    padding-bottom: rem(50px);
+    box-sizing: border-box;
+  }
+
+  &-sentinel {
+    height: rem(1px);
+  }
+}

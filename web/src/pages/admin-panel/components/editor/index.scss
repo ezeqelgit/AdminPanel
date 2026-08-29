@@ -1,0 +1,42 @@
+.editor {
+  width: 100%;
+  @include flex-column;
+  gap: rem(30px);
+
+  &-file {
+    display: none;
+  }
+
+  &-section {
+    @include flex-space-between;
+    align-items: flex-start;
+    gap: rem(38px);
+
+    .input-container,
+    .button-container {
+      flex: 1;
+    }
+
+    .input-container > p,
+    .button-container > p {
+      font-size: rem(16px);
+    }
+
+    .button-container {
+      gap: rem(15px);
+    }
+
+    .input, .button {
+      height: rem(45px);
+    }
+  }
+
+  > .button-container {
+    width: fit-content;
+
+    .button {
+      width: fit-content;
+      margin-top: rem(20px);
+    }
+  }
+}

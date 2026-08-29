@@ -1,0 +1,60 @@
+.list-item {
+  @include flex-space-between;
+
+  &-info {
+    @include flex-center;
+    gap: rem(10px);
+
+    &-icon {
+      width: rem(53px);
+      height: rem(53px);
+      border-radius: 50%;
+      background: rgba(190, 163, 112, 1);
+      @include flex-center;
+    }
+
+    &-text {
+      @include flex-column;
+      gap: rem(10px);
+
+      .title {
+        font-size: rem(16px);
+        color: rgba(255, 255, 255, 1);
+      }
+
+      .subtitle {
+        font-size: rem(14px);
+        color: rgba(190, 163, 112, 1);
+      }
+    }
+  }
+
+  &-actions {
+    @include flex-center;
+    gap: rem(10px);
+
+    .button {
+      width: rem(40px);
+      height: rem(40px);
+      padding: 0;
+
+      > svg {
+        width: rem(20px);
+        height: rem(20px);
+      }
+
+      &.delete {
+        background: rgba(190, 112, 112, 1);
+
+        &:hover {
+          background: rgb(255, 145, 145);
+        }
+
+        &:active {
+          transition: none;
+          background: rgb(190, 112, 112, 1);
+        }
+      }
+    }
+  }
+}

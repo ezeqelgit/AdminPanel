@@ -1,0 +1,11 @@
+@use 'sass:math';
+
+$rem-base: 16px;
+
+@function rem($value) {
+  @if math.is-unitless($value) {
+    $value: $value * 1px;
+  }
+
+  @return math.div($value, $rem-base) * 1rem;
+}
